@@ -1,16 +1,47 @@
+## Building in public
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=240&section=header&text=varun%20sahukar&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=FullStack%20Developer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="varun sahukar banner"/>
+
+# Varun Sahukar
+
+> Technical founder
+
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=varunsahukar"><img src="https://www.gitskins.com/api/section/hero?username=varunsahukar&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F146011595%3Fu%3Dba54b77634ec18fcd75118684b439aeb84975907%26v%3D4" alt="varunsahukar hero visual" /></a>
+</p>
+
 </div>
 
-## varun sahukar
+## The point of view
 
-**Software Engineer**
+> Building useful things and learning in public.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varunsahukar9798/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:varunsauhkar9798@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://varunsahukar9798-portfoilo.vercel.app/)
+- 📍 Based in **Bangalore**
+- 🌐 [Website](https://varunsahukar.vercel.app)
+- 👥 **6** followers · **11** following
 
-![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-ffffff?style=flat-square)
+*Small, useful work over vague claims.*
 
-I'm a full-stack developer, and I take ownership of the entire product lifecycle from architecting robust APIs and scalable data models to building intuitive, high performance user interfaces. I focus on creating reliable and resilient systems that solve real problems and deliver seamless user experiences.
+## Products and proof
 
+<table>
+<tr><td width="32%"><b><a href="https://github.com/varunsahukar/Solo-Bot">Solo-Bot</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 1 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/varunsahukar/Lumina">Lumina</a></b></td><td>lumina<br/><sub>TypeScript · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/varunsahukar/portfoilo">portfoilo</a></b></td><td>portfoilo<br/><sub>JavaScript · 0 stars</sub></td></tr>
+</table>
 
+## Momentum
 
+<table>
+<tr><td align="center"><b>8</b><br/><sub>repos</sub></td><td align="center"><b>1</b><br/><sub>stars</sub></td><td align="center"><b>346</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Start a conversation
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=varunsahukar&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F146011595%3Fu%3Dba54b77634ec18fcd75118684b439aeb84975907%26v%3D4" alt="varunsahukar social visual" />
+</p>
+
+<a href="https://github.com/varunsahukar">GitHub</a> · <a href="https://varunsahukar.vercel.app">Website</a>
+
+<p align="center"><sub>Varun Sahukar · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=varunsahukar">GitSkins</a></sub></p>
